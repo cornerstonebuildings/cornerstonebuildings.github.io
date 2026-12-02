@@ -326,7 +326,7 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
 
       <div class="card" id="quote">
         <h2>Tell us what you want built</h2>
-        <p class="intro">Share the size and site. We will follow up by phone or email. This form does not display a price.</p>
+        <p class="intro">Name, a phone or email, zip code and building type is enough to start. Size and address help if you have them. We will follow up by phone or email. This form does not display a price.</p>
         <form id="f" action="https://formspree.io/f/maeogvvb" method="POST" novalidate>
           <input type="hidden" name="_subject" value="Quote request: Cornerstone Buildings">
           <input type="hidden" name="source" value="Cornerstone Buildings site">
@@ -342,11 +342,11 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
             </div>
             <div>
               <label for="ph">Phone</label>
-              <input id="ph" name="phone" type="tel" autocomplete="tel" required>
+              <input id="ph" name="phone" type="tel" autocomplete="tel">
             </div>
             <div>
               <label for="em">Email</label>
-              <input id="em" name="email" type="email" autocomplete="email" required>
+              <input id="em" name="email" type="email" autocomplete="email">
             </div>
             <div class="span2">
               <label for="bt">Building type</label>
@@ -361,12 +361,12 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
               </select>
             </div>
             <div>
-              <label for="w">Width (ft)</label>
-              <input id="w" name="width_ft" type="number" inputmode="numeric" min="10" max="200" placeholder="30" required>
+              <label for="w">Width (ft, optional)</label>
+              <input id="w" name="width_ft" type="number" inputmode="numeric" min="10" max="200" placeholder="30">
             </div>
             <div>
-              <label for="l">Length (ft)</label>
-              <input id="l" name="length_ft" type="number" inputmode="numeric" min="10" max="400" placeholder="40" required>
+              <label for="l">Length (ft, optional)</label>
+              <input id="l" name="length_ft" type="number" inputmode="numeric" min="10" max="400" placeholder="40">
             </div>
             <div>
               <label for="h">Eave height (ft)</label>
@@ -389,16 +389,18 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
               <input id="z" name="zip" inputmode="numeric" maxlength="5" placeholder="37040" required autocomplete="postal-code">
             </div>
             <div class="span2">
-              <label for="ad">Property address</label>
-              <input id="ad" name="address" autocomplete="street-address" placeholder="Street, city, state" required>
+              <label for="ad">Property address (optional)</label>
+              <input id="ad" name="address" autocomplete="street-address" placeholder="Street, city, state">
             </div>
             <div class="span2">
-              <label for="s">Ready to sign within 30 days?</label>
-              <select id="s" name="sign_within_30_days" required>
+              <label for="s">When do you want it built? (optional)</label>
+              <select id="s" name="when_do_you_want_it_built">
                 <option value="">Choose one</option>
-                <option>Yes</option>
-                <option>No</option>
-                <option>Not sure</option>
+                <option>As soon as possible</option>
+                <option>Within 30 days</option>
+                <option>1 to 3 months</option>
+                <option>3 to 6 months</option>
+                <option>Just looking</option>
               </select>
             </div>
           </div>
@@ -577,7 +579,7 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
     <div class="wrap two-col">
       <div>
         <h2>Short on time? Send the basics.</h2>
-        <p class="lede">Name, phone, zip code and building type is enough to start. We call or email to fill in the rest, like size, doors and the site. Prefer to talk? Call or text <a href="tel:+19727635775" style="font-weight:700">972-763-5775</a>.</p>
+        <p class="lede">Name, a phone or email, zip code and building type is enough to start. We call or email to fill in the rest, like size, doors and the site. Prefer to talk? Call or text <a href="tel:+19727635775" style="font-weight:700">972-763-5775</a>.</p>
         <p>Looking for something specific? See <a href="metal-carports.html">metal carports</a>, <a href="metal-garages.html">metal garages</a>, <a href="metal-barns.html">metal barns</a>, <a href="metal-workshops.html">metal workshops</a> or <a href="rv-covers.html">RV covers</a>.</p>
       </div>
       <div class="card">
@@ -592,10 +594,10 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
           </div>
           <div class="grid">
             <div class="span2"><label for="q-nm">Name</label><input id="q-nm" name="name" autocomplete="name" required></div>
-            <div><label for="q-ph">Phone</label><input id="q-ph" name="phone" type="tel" autocomplete="tel" required></div>
+            <div><label for="q-ph">Phone</label><input id="q-ph" name="phone" type="tel" autocomplete="tel"></div>
+            <div><label for="q-em">Email</label><input id="q-em" name="email" type="email" autocomplete="email"></div>
             <div><label for="q-zp">Zip code</label><input id="q-zp" name="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" required></div>
             <div class="span2"><label for="q-bt">Building type</label><select id="q-bt" name="building_type" required><option value="">Choose one</option><option>Carport</option><option>Garage</option><option>Barn</option><option>Workshop</option><option>RV cover</option><option>Other</option></select></div>
-            <div class="span2"><label for="q-em">Email (optional)</label><input id="q-em" name="email" type="email" autocomplete="email"></div>
             <div class="span2"><label for="q-dt">Size or notes (optional)</label><textarea id="q-dt" name="details" placeholder="Example: 24 x 30, two roll-up doors"></textarea></div>
           </div>
           <button class="cta" type="submit">Send my quote request</button>
@@ -631,14 +633,17 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
     var w=$('w').value,l=$('l').value,h=$('h').value,z=$('z').value.trim();
     var nm=$('nm').value.trim(),ad=$('ad').value.trim(),ph=$('ph').value.trim(),em=$('em').value.trim();
     var s=$('s').value,bt=$('bt').value,msg=$('msg');
+    var phDigits=ph.replace(/\D/g,'');
     if($('company').value){e.preventDefault();return}
-    if(!nm||!ph||!/\S+@\S+\.\S+/.test(em)){e.preventDefault();msg.textContent='Enter your name, phone and a valid email.';$('nm').focus();return}
+    if(!nm){e.preventDefault();msg.textContent='Enter your name.';$('nm').focus();return}
+    if(phDigits.length&&phDigits.length<10){e.preventDefault();msg.textContent='Enter a phone number with area code, or leave it blank and use email.';$('ph').focus();return}
+    if(em&&!/\S+@\S+\.\S+/.test(em)){e.preventDefault();msg.textContent='That email does not look right. Fix it or leave it blank and use a phone number.';$('em').focus();return}
+    if(phDigits.length<10&&!em){e.preventDefault();msg.textContent='Enter a phone number or an email so we can reach you.';$('ph').focus();return}
     if(!bt){e.preventDefault();msg.textContent='Choose a building type.';$('bt').focus();return}
-    if(!(+w>=10&&+l>=10)){e.preventDefault();msg.textContent='Enter the width and length of the building, at least 10 feet each.';$('w').focus();return}
+    if((w!==''&&!(+w>=10))||(l!==''&&!(+l>=10))){e.preventDefault();msg.textContent='If you know the size, enter a width and length of at least 10 feet each.';$('w').focus();return}
+    if((w!=='')!==(l!=='')){e.preventDefault();msg.textContent='Enter both width and length, or leave both blank.';$('w').focus();return}
     if(!/^\d{5}$/.test(z)){e.preventDefault();msg.textContent='Enter a 5-digit zip code.';$('z').focus();return}
-    if(!ad){e.preventDefault();msg.textContent='Enter the property address.';$('ad').focus();return}
-    if(!s){e.preventDefault();msg.textContent='Tell us if you plan to sign within 30 days.';$('s').focus();return}
-    $('size').value=w+'x'+l+(h?'x'+h:'');
+    if(w!==''&&l!==''){$('size').value=w+'x'+l+(h?'x'+h:'');}
     e.preventDefault();
     msg.textContent='Sending your request…';
     fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
@@ -658,10 +663,11 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
       if(g('_gotcha').value){return}
       var nm=g('name').value.trim(),ph=g('phone').value.replace(/\D/g,''),z=g('zip').value.trim(),bt=g('building_type').value,em=g('email').value.trim();
       if(!nm){msg.textContent='Enter your name.';g('name').focus();return}
-      if(ph.length<10){msg.textContent='Enter a phone number with area code.';g('phone').focus();return}
+      if(ph.length&&ph.length<10){msg.textContent='Enter a phone number with area code, or leave it blank and use email.';g('phone').focus();return}
+      if(em&&!/\S+@\S+\.\S+/.test(em)){msg.textContent='That email does not look right. Fix it or leave it blank and use a phone number.';g('email').focus();return}
+      if(ph.length<10&&!em){msg.textContent='Enter a phone number or an email so we can reach you.';g('phone').focus();return}
       if(!/^\d{5}$/.test(z)){msg.textContent='Enter a 5-digit zip code.';g('zip').focus();return}
       if(!bt){msg.textContent='Choose a building type.';g('building_type').focus();return}
-      if(em&&!/\S+@\S+\.\S+/.test(em)){msg.textContent='That email does not look right. Fix it or leave it blank.';g('email').focus();return}
       msg.textContent='Sending your request\u2026';
       fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
         .then(function(r){if(r.ok){location.href='thanks.html'}else{throw 0}})

@@ -346,10 +346,10 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
           </div>
           <div class="grid">
             <div class="span2"><label for="q-nm">Name</label><input id="q-nm" name="name" autocomplete="name" required></div>
-            <div><label for="q-ph">Phone</label><input id="q-ph" name="phone" type="tel" autocomplete="tel" required></div>
+            <div><label for="q-ph">Phone</label><input id="q-ph" name="phone" type="tel" autocomplete="tel"></div>
+            <div><label for="q-em">Email</label><input id="q-em" name="email" type="email" autocomplete="email"></div>
             <div><label for="q-zp">Zip code</label><input id="q-zp" name="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" required></div>
             <div class="span2"><label for="q-bt">Building type</label><select id="q-bt" name="building_type" required><option value="">Choose one</option><option>Carport</option><option>Garage</option><option>Barn</option><option selected>Workshop</option><option>RV cover</option><option>Other</option></select></div>
-            <div class="span2"><label for="q-em">Email (optional)</label><input id="q-em" name="email" type="email" autocomplete="email"></div>
             <div class="span2"><label for="q-dt">Size or notes (optional)</label><textarea id="q-dt" name="details" placeholder="Example: 24 x 30, two roll-up doors"></textarea></div>
           </div>
           <button class="cta" type="submit">Send my quote request</button>
@@ -463,10 +463,11 @@ textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
       if(g('_gotcha').value){return}
       var nm=g('name').value.trim(),ph=g('phone').value.replace(/\D/g,''),z=g('zip').value.trim(),bt=g('building_type').value,em=g('email').value.trim();
       if(!nm){msg.textContent='Enter your name.';g('name').focus();return}
-      if(ph.length<10){msg.textContent='Enter a phone number with area code.';g('phone').focus();return}
+      if(ph.length&&ph.length<10){msg.textContent='Enter a phone number with area code, or leave it blank and use email.';g('phone').focus();return}
+      if(em&&!/\S+@\S+\.\S+/.test(em)){msg.textContent='That email does not look right. Fix it or leave it blank and use a phone number.';g('email').focus();return}
+      if(ph.length<10&&!em){msg.textContent='Enter a phone number or an email so we can reach you.';g('phone').focus();return}
       if(!/^\d{5}$/.test(z)){msg.textContent='Enter a 5-digit zip code.';g('zip').focus();return}
       if(!bt){msg.textContent='Choose a building type.';g('building_type').focus();return}
-      if(em&&!/\S+@\S+\.\S+/.test(em)){msg.textContent='That email does not look right. Fix it or leave it blank.';g('email').focus();return}
       msg.textContent='Sending your request\u2026';
       fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
         .then(function(r){if(r.ok){location.href='thanks.html'}else{throw 0}})
