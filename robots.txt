@@ -1,14 +1,37 @@
-# Placeholder site URL: https://cornerstonebuildings.github.io/
-# Update the Sitemap URL (and all other absolute URLs in this project)
-# once the site is actually hosted. Crawlers only honor robots.txt at
-# the site root. A GitHub Pages user/organization site
-# (repo named cornerstonebuildings.github.io) serves this file at
-# https://cornerstonebuildings.github.io/robots.txt. A project site
-# (for example username.github.io/cornerstone-site/) is served under
-# a subpath; in that case put a robots.txt at the account root or
-# switch to a custom domain so this file sits at the domain root.
+# Cornerstone Buildings: all crawlers, including search and AI answer engines, are welcome.
 
 User-agent: *
+Allow: /
+Disallow: /thanks.html
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
 Allow: /
 
 Sitemap: https://cornerstonebuildings.github.io/sitemap.xml
