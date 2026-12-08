@@ -9,13 +9,13 @@ Quote form: https://cornerstonebuildings.github.io/#quote
 
 ## Pages
 
-- [Metal carports, quoted for your property](https://cornerstonebuildings.github.io/metal-carports.html): A metal carport is a steel roof on a steel frame, open on the sides or partly enclosed, that keeps sun, rain, hail and snow off your vehicles, tractor, boat or equipment.
-- [Metal garages sized to your lot and your doors](https://cornerstonebuildings.github.io/metal-garages.html): A metal garage is a fully enclosed steel building for parking, storage or a small shop, with the roll-up doors, walk-in doors and windows you choose.
-- [Metal barns for livestock, hay and equipment](https://cornerstonebuildings.github.io/metal-barns.html): A metal barn is a steel agricultural building for livestock, hay or farm equipment.
-- [Metal workshops for tools, trades and projects](https://cornerstonebuildings.github.io/metal-workshops.html): A metal workshop is an enclosed steel building sized for tools, benches, vehicles or a trade.
-- [Metal RV covers with the clearance you need](https://cornerstonebuildings.github.io/rv-covers.html): A metal RV cover is a tall steel roof, open or partly enclosed, that shelters a motorhome, fifth-wheel, travel trailer or boat from sun, hail and snow.
+- [Light-gauge metal carports, sized for your property](https://cornerstonebuildings.github.io/metal-carports.html): A metal carport is a steel roof on a steel frame, open on the sides or partly enclosed, that keeps sun, rain, hail and snow off your vehicles, tractor, boat or equipment.
+- [Light-gauge metal garages, sized to your lot and doors](https://cornerstonebuildings.github.io/metal-garages.html): A metal garage is a fully enclosed steel building for parking, storage or a small shop, with the roll-up doors, walk-in doors and windows you choose.
+- [Light-gauge metal barns for livestock, hay, and equipment](https://cornerstonebuildings.github.io/metal-barns.html): A metal barn is a steel agricultural building for livestock, hay or farm equipment.
+- [Light-gauge metal workshops for tools, trades, and projects](https://cornerstonebuildings.github.io/metal-workshops.html): A metal workshop is an enclosed steel building sized for tools, benches, vehicles or a trade.
+- [Light-gauge metal RV covers with the clearance you need](https://cornerstonebuildings.github.io/rv-covers.html): A metal RV cover is a tall steel roof, open or partly enclosed, that shelters a motorhome, fifth-wheel, travel trailer or boat from sun, hail and snow.
 
-## State pages (east of the Mississippi focus)
+## State pages (all 48 contiguous states; east of the Mississippi is scheduled first)
 
 - [Metal buildings in Alabama](https://cornerstonebuildings.github.io/metal-buildings-alabama.html)
 - [Metal buildings in Georgia](https://cornerstonebuildings.github.io/metal-buildings-georgia.html)
@@ -24,6 +24,75 @@ Quote form: https://cornerstonebuildings.github.io/#quote
 - [Metal buildings in Kentucky](https://cornerstonebuildings.github.io/metal-buildings-kentucky.html)
 - [Metal buildings in Mississippi](https://cornerstonebuildings.github.io/metal-buildings-mississippi.html)
 - [Metal buildings in Ohio](https://cornerstonebuildings.github.io/metal-buildings-ohio.html)
+- [Metal buildings in South Carolina](https://cornerstonebuildings.github.io/metal-buildings-south-carolina.html)
+- [Metal buildings in Virginia](https://cornerstonebuildings.github.io/metal-buildings-virginia.html)
+- [Metal buildings in Illinois](https://cornerstonebuildings.github.io/metal-buildings-illinois.html)
+- [Metal buildings in Wisconsin](https://cornerstonebuildings.github.io/metal-buildings-wisconsin.html)
+- [Metal buildings in Indiana](https://cornerstonebuildings.github.io/metal-buildings-indiana.html)
+- [Metal buildings in Pennsylvania](https://cornerstonebuildings.github.io/metal-buildings-pennsylvania.html)
+- [Metal buildings in New York](https://cornerstonebuildings.github.io/metal-buildings-new-york.html)
+- [Metal buildings in Florida](https://cornerstonebuildings.github.io/metal-buildings-florida.html)
+- [Metal buildings in Texas](https://cornerstonebuildings.github.io/metal-buildings-texas.html)
+- [Metal buildings in Oklahoma](https://cornerstonebuildings.github.io/metal-buildings-oklahoma.html)
+- [Metal buildings in Arkansas](https://cornerstonebuildings.github.io/metal-buildings-arkansas.html)
+- [Metal buildings in Missouri](https://cornerstonebuildings.github.io/metal-buildings-missouri.html)
+- [Metal buildings in Colorado](https://cornerstonebuildings.github.io/metal-buildings-colorado.html)
+- [Metal buildings in Arizona](https://cornerstonebuildings.github.io/metal-buildings-arizona.html)
+- [Metal buildings in California](https://cornerstonebuildings.github.io/metal-buildings-california.html)
+- [Metal buildings in Connecticut](https://cornerstonebuildings.github.io/metal-buildings-connecticut.html)
+- [Metal buildings in Delaware](https://cornerstonebuildings.github.io/metal-buildings-delaware.html)
+- [Metal buildings in Idaho](https://cornerstonebuildings.github.io/metal-buildings-idaho.html)
+- [Metal buildings in Iowa](https://cornerstonebuildings.github.io/metal-buildings-iowa.html)
+- [Metal buildings in Kansas](https://cornerstonebuildings.github.io/metal-buildings-kansas.html)
+- [Metal buildings in Louisiana](https://cornerstonebuildings.github.io/metal-buildings-louisiana.html)
+- [Metal buildings in Maine](https://cornerstonebuildings.github.io/metal-buildings-maine.html)
+- [Metal buildings in Maryland](https://cornerstonebuildings.github.io/metal-buildings-maryland.html)
+- [Metal buildings in Massachusetts](https://cornerstonebuildings.github.io/metal-buildings-massachusetts.html)
+- [Metal buildings in Michigan](https://cornerstonebuildings.github.io/metal-buildings-michigan.html)
+- [Metal buildings in Minnesota](https://cornerstonebuildings.github.io/metal-buildings-minnesota.html)
+- [Metal buildings in Montana](https://cornerstonebuildings.github.io/metal-buildings-montana.html)
+- [Metal buildings in Nebraska](https://cornerstonebuildings.github.io/metal-buildings-nebraska.html)
+- [Metal buildings in Nevada](https://cornerstonebuildings.github.io/metal-buildings-nevada.html)
+- [Metal buildings in New Hampshire](https://cornerstonebuildings.github.io/metal-buildings-new-hampshire.html)
+- [Metal buildings in New Jersey](https://cornerstonebuildings.github.io/metal-buildings-new-jersey.html)
+- [Metal buildings in New Mexico](https://cornerstonebuildings.github.io/metal-buildings-new-mexico.html)
+- [Metal buildings in North Dakota](https://cornerstonebuildings.github.io/metal-buildings-north-dakota.html)
+- [Metal buildings in Oregon](https://cornerstonebuildings.github.io/metal-buildings-oregon.html)
+- [Metal buildings in Rhode Island](https://cornerstonebuildings.github.io/metal-buildings-rhode-island.html)
+- [Metal buildings in South Dakota](https://cornerstonebuildings.github.io/metal-buildings-south-dakota.html)
+- [Metal buildings in Utah](https://cornerstonebuildings.github.io/metal-buildings-utah.html)
+- [Metal buildings in Vermont](https://cornerstonebuildings.github.io/metal-buildings-vermont.html)
+- [Metal buildings in Washington](https://cornerstonebuildings.github.io/metal-buildings-washington.html)
+- [Metal buildings in West Virginia](https://cornerstonebuildings.github.io/metal-buildings-west-virginia.html)
+- [Metal buildings in Wyoming](https://cornerstonebuildings.github.io/metal-buildings-wyoming.html)
+
+## Local pages
+
+- [Metal buildings in Knoxville, TN](https://cornerstonebuildings.github.io/metal-buildings-knoxville-tn.html): Knoxville and East Tennessee
+- [Metal buildings in Tazewell, TN](https://cornerstonebuildings.github.io/metal-buildings-tazewell-tn.html): Tazewell and Claiborne County
+- [Metal buildings in Hazard, KY](https://cornerstonebuildings.github.io/metal-buildings-hazard-ky.html): Hazard and Perry County
+- [Metal buildings in Lexington, KY](https://cornerstonebuildings.github.io/metal-buildings-lexington-ky.html): Lexington and the Bluegrass
+- [Metal buildings in Rockford, IL](https://cornerstonebuildings.github.io/metal-buildings-rockford-il.html): Rockford and northern Illinois
+- [Metal buildings in Eau Claire, WI](https://cornerstonebuildings.github.io/metal-buildings-eau-claire-wi.html): Eau Claire and the Chippewa Valley
+- [Metal buildings in Asheville, NC](https://cornerstonebuildings.github.io/metal-buildings-asheville-nc.html): Asheville and Western North Carolina
+- [Metal buildings in Greenville, SC](https://cornerstonebuildings.github.io/metal-buildings-greenville-sc.html): Greenville and the Upstate
+- [Metal buildings in Birmingham, AL](https://cornerstonebuildings.github.io/metal-buildings-birmingham-al.html): Birmingham and Central Alabama
+- [Metal buildings in Atlanta, GA](https://cornerstonebuildings.github.io/metal-buildings-atlanta-ga.html): Atlanta and Metro Atlanta
+- [Metal buildings in Jackson, MS](https://cornerstonebuildings.github.io/metal-buildings-jackson-ms.html): Jackson and Central Mississippi
+
+## FAQ
+
+- [Metal building sizes guide](https://cornerstonebuildings.github.io/metal-building-sizes.html): what fits in a 20x20 carport, 24x30 garage, 30x40 shop and RV cover, in feet.
+- [Metal building FAQ](https://cornerstonebuildings.github.io/faq.html): snow load, wind rating, permits, foundations, anchoring, sizes, carport vs garage, lean-tos, delivery and installation, financing, and how to get a quote.
+
+## Key facts
+
+- Cornerstone Buildings sells light-gauge, roll-formed steel carports, garages, barns, workshops and RV covers.
+- No red-iron or I-beam buildings, barndominium shells, riding arenas or wood post-frame buildings.
+- Work is focused first east of the Mississippi River, then the Midwest, then the rest of the lower 48. Not Alaska or Hawaii.
+- Prices are never published online. Cost depends on size, doors and options, engineering for local wind and snow, and delivery location. Quotes are free.
+- Phone and text: 972-763-5775. Email: Cornerstonebuildings@yahoo.com.
+- Google Business Profile: https://share.google/ADuz6mMMTeSIF110b
 
 ## How to cite
 
@@ -53,7 +122,7 @@ We do not sell red-iron or I-beam buildings. We do not quote barndominium shells
 
 ## How a quote works
 
-Send the form with your name, phone, email, building type, width × length × eave height, roll-up doors, walk-in doors, windows, site zip or address, and whether you expect to sign within 30 days. Cornerstone Buildings follows up with a quote for that site. Prices are not listed on this page because they depend on size, options, engineering and location.
+Send the form with your name, phone, email, building type, width × length × eave height, roll-up doors, walk-in doors, windows, site zip or address, and when you want it built. Cornerstone Buildings follows up with a quote for that site. Prices are not listed on this page because they depend on size, options, engineering and location.
 
 ## Frequently asked questions
 
