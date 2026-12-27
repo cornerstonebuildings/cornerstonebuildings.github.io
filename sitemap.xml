@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://cornerstonebuildings.github.io/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -206,19 +206,19 @@
   </url>
   <url>
     <loc>https://cornerstonebuildings.github.io/metal-buildings-texas.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cornerstonebuildings.github.io/metal-buildings-oklahoma.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cornerstonebuildings.github.io/metal-buildings-arkansas.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -278,7 +278,7 @@
   </url>
   <url>
     <loc>https://cornerstonebuildings.github.io/metal-buildings-louisiana.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -433,4 +433,8 @@
   <url><loc>https://cornerstonebuildings.github.io/metal-buildings-little-rock-ar.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://cornerstonebuildings.github.io/metal-buildings-baton-rouge-la.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://cornerstonebuildings.github.io/commercial-metal-buildings.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://cornerstonebuildings.github.io/metal-buildings-san-antonio-tx.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://cornerstonebuildings.github.io/metal-buildings-austin-tx.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://cornerstonebuildings.github.io/metal-buildings-shreveport-la.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://cornerstonebuildings.github.io/metal-buildings-fayetteville-ar.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
 </urlset>
